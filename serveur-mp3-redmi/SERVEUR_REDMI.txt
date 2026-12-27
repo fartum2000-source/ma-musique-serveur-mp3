@@ -1,0 +1,53 @@
+SERVEUR MP3 — SUR UN TÉLÉPHONE XIAOMI REDMI (ANDROID)
+
+Le Redmi reste branché, en Wi-Fi. Pas besoin de le rooter.
+
+1. LES APPLICATIONS (sur le Redmi, avec Chrome)
+
+Sur chaque page, appuie sur « Download APK » de la version la plus récente, puis ouvre-la.
+Ne prends pas Termux sur le Play Store : ce n'est pas la même version.
+- Termux, qui fait tourner le serveur : https://f-droid.org/packages/com.termux/
+- Termux:Boot, qui le relance au démarrage : https://f-droid.org/packages/com.termux.boot/
+
+Ouvre Termux:Boot une fois, sinon Android ne le lancera jamais.
+
+2. LES RÉGLAGES XIAOMI (sinon le téléphone coupe tout au bout d'un moment)
+
+Pour Termux et Termux:Boot : appui long sur l'icône, Infos sur l'application.
+- Démarrage automatique : activé
+- Économiseur de batterie : aucune restriction
+Si tes options pour les développeurs proposent « Désactiver les restrictions liées aux
+processus enfants », active-la aussi.
+
+3. LE SERVEUR
+
+Télécharge serveur-mp3-redmi.zip sur le Redmi : il doit être dans le dossier Download.
+Ouvre Termux et tape cette ligne, puis accepte l'accès aux fichiers :
+
+   termux-setup-storage
+
+Puis celle-ci (compte quelques minutes) :
+
+   unzip -o ~/storage/downloads/serveur-mp3-redmi.zip && bash serveur-mp3-redmi/serveur_redmi.sh
+
+À la fin, « C'est en marche » s'affiche. Ensuite, dans Termux :
+   mp3 etat        dit s'il tourne
+   mp3 arreter     l'arrête (il repartira au prochain démarrage du téléphone)
+   mp3 demarrer    le relance
+   mp3 journal     montre les derniers messages, en cas de problème
+
+Chaque nuit, vers 4 h 30, il se met à jour et redémarre.
+
+4. RELIER LE REDMI À TON COMPTE (une seule fois)
+
+a. Sur le Redmi, ouvre cette page avec Chrome : https://ma-musique-enn.pages.dev/#pc
+b. Connecte-toi avec le même compte Google que sur ton iPhone.
+c. Touche « Relier ce téléphone ». Si Chrome pose une question, réponds « Autoriser ».
+
+Sur ton iPhone : menu ⋮ d'un titre, « Télécharger en MP3 », puis « Télécharger avec mon PC ».
+Le bouton dit « PC », mais c'est le Redmi qui travaille. Ça marche où que tu sois.
+
+Un seul serveur sert à la fois : si le PC et le Redmi sont reliés tous les deux, c'est le
+dernier relié qui travaille, et l'autre prend la suite s'il s'éteint.
+
+Utilise uniquement des contenus dont tu détiens les droits ou dont la copie est autorisée.

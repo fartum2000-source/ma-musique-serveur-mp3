@@ -1,0 +1,49 @@
+SERVEUR MP3 — MA MUSIQUE
+
+1. INSTALLER (une seule fois, sur le PC)
+
+- Installe Python 3.11 ou plus récent : https://www.python.org/downloads/
+- Extrais tout le dossier du zip, puis double-clique sur SERVEUR_H24_INSTALLER.bat.
+  Si Windows demande un mot de passe administrateur que tu n'as pas, réponds Non :
+  ça marche aussi.
+- L'ancien serveur était déjà installé ? Fais pareil : le nouveau prend sa place.
+
+2. RELIER LE PC À TON COMPTE (une seule fois)
+
+À la fin de l'installation, la page « Télécharger avec ton PC » de Ma musique s'ouvre.
+- Connecte-toi avec le même compte Google que sur ton téléphone.
+- Touche « Relier ce PC ». Si le navigateur pose une question, réponds « Autoriser ».
+
+3. TÉLÉCHARGER
+
+Menu ⋮ d'un titre, « Télécharger en MP3 », puis « Télécharger avec mon PC ».
+Ça marche sur le PC, et sur ton téléphone où que tu sois. Il n'y a pas d'adresse à régler.
+Le MP3 est rangé sur l'appareil qui l'a demandé, pas sur les autres.
+
+4. PARTAGER AVEC TA FAMILLE (si tu veux)
+
+Seulement pour l'admin du site. Rien n'est partagé tant que tu ne l'as pas demandé.
+- Dans ton profil, page « Admin » : copie la règle, publie-la dans Firebase, puis touche
+  « C'est publié : ouvrir les demandes ». Relie aussi ce PC avec le compte admin.
+- Les personnes qui veulent des MP3 font une demande. Tu touches « Autoriser » ou « Refuser »,
+  et tu peux retirer quelqu'un quand tu veux : ses demandes s'arrêtent tout de suite.
+- Les limites (personnes, titres par jour) se règlent au même endroit. Tes propres titres passent toujours.
+
+BON À SAVOIR
+
+- Le PC doit être allumé, avec ta session Windows ouverte. S'il est éteint, ta demande
+  est gardée une semaine : il la fera en se rallumant.
+- Le serveur démarre tout seul avec ta session, sans fenêtre. Il empêche le PC de se
+  mettre en veille, mais pas si tu fermes l'écran d'un portable.
+- Le MP3 passe par ton compte Google, puis il en est effacé.
+- Pour tout arrêter et désinstaller : SERVEUR_H24_ARRETER.bat.
+- En cas de problème, regarde journal.txt : touche Windows + R, puis
+  %LOCALAPPDATA%\MaMusique\serveur-mp3
+
+SANS L'INSTALLER POUR DE BON
+
+INSTALLER_SERVEUR_MP3.bat une fois, puis LANCER_SERVEUR_MP3.bat : le serveur tourne
+tant que la fenêtre reste ouverte. Inutile si tu as fait l'étape 1.
+
+Utilise uniquement des contenus dont tu détiens les droits ou dont la copie est autorisée.
+Respecte les conditions des plateformes et les droits des ayants droit.
